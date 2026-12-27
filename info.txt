@@ -1,0 +1,2 @@
+b619e6b9e9423b806f63f8b24dadc584b949cfb4783676e0d45feaef6737cdea262fbb06516c6c8e3368b4bb0a9a8e9edad3e70c664052787942fe387f6d150b
+{"id": "chat", "versi": "1.0", "ikon": "chat", "api": 3, "nama": "Chat", "ket": "Baca chat TikTok, YouTube, Facebook, dan Twitch di satu panel, lalu tampilkan komentarnya di siaran", "nama_en": "Chat", "ket_en": "Read TikTok, YouTube, Facebook, and Twitch chat in one panel, then show comments on your stream", "ukuran": 30537}
