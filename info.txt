@@ -1,2 +1,2 @@
-3b7dfb05431a28e76442a7a59fc03a7e5a9ff923b6a73f1eda3f1389a26f9abd79f23d8ea0790645a2b506ce4ef25ce01717394f072c85d2c6006179014c990f
-{"id": "chat", "versi": "1.1", "ikon": "chat", "api": 3, "nama": "Chat", "ket": "Baca chat TikTok, YouTube, Facebook, dan Twitch di satu panel, lalu tampilkan komentarnya di siaran", "nama_en": "Chat", "ket_en": "Read TikTok, YouTube, Facebook, and Twitch chat in one panel, then show comments on your stream", "ukuran": 31199}
+d30e1161bca5c927dd8c87978b10d50c88bf704817478fafb7f7c290e89f01b00c9b39b370bcfab46470acbd377c2140c23f3115e6b20d2ce0922b17451ea602
+{"id": "chat", "versi": "1.2", "ikon": "chat", "api": 3, "nama": "Chat", "ket": "Baca chat TikTok, YouTube, Facebook, dan Twitch di satu panel, lalu tampilkan komentarnya di siaran", "nama_en": "Chat", "ket_en": "Read TikTok, YouTube, Facebook, and Twitch chat in one panel, then show comments on your stream", "ukuran": 31363}
