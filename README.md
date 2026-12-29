@@ -4,4 +4,4 @@ Baca chat TikTok, YouTube, Facebook, dan Twitch di satu panel, lengkap dengan ha
 
 Plugin untuk MiphoMix. Pasang dari dalam aplikasi: menu Plugin, lalu Unduh.
 
-Versi terbaru: 1.3
+Versi terbaru: 1.4
